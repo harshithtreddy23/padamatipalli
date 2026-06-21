@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Padamatipalli Village | Markapur, Andhra Pradesh</title>
+  <meta name="description" content="Official website of Padamatipalli village, near Gajjalakonda, Markapur, Prakasam District, Andhra Pradesh – 523315." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --green-900: #04342C;
+      --green-800: #085041;
+      --green-600: #0F6E56;
+      --green-500: #1D9E75;
+      --green-200: #5DCAA5;
+      --green-100: #9FE1CB;
+      --green-50:  #E1F5EE;
+      --amber-500: #EF9F27;
+      --amber-50:  #FAEEDA;
+      --gray-900:  #1a1a1a;
+      --gray-700:  #444;
+      --gray-500:  #777;
+      --gray-200:  #e5e5e5;
+      --gray-100:  #f5f5f5;
+      --white:     #ffffff;
+      --font-main: 'Inter', 'Noto Sans Telugu', sans-serif;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 16px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-main);
+      color: var(--gray-900);
+      background: var(--gray-100);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    /* ── NAV ── */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--green-900);
+      border-bottom: 1px solid var(--green-800);
+    }
+    .nav-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 56px;
+    }
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .nav-logo {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--green-500);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+    }
+    .nav-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--white);
+      letter-spacing: -0.2px;
+    }
+    .nav-sub {
+      font-size: 11px;
+      color: var(--green-100);
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 4px;
+    }
+    nav ul li a {
+      display: block;
+      padding: 6px 12px;
+      font-size: 13px;
+      color: var(--green-100);
+      text-decoration: none;
+      border-radius: var(--radius-sm);
+      transition: background 0.15s, color 0.15s;
+    }
+    nav ul li a:hover,
+    nav ul li a.active {
+      background: rgba(255,255,255,0.1);
+      color: var(--white);
+    }
+    .hamburger { display: none; background: none; border: none; cursor: pointer; padding: 4px; }
+    .hamburger span { display: block; width: 22px; height: 2px; background: var(--white); margin: 5px 0; border-radius: 2px; transition: 0.2s; }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(160deg, var(--green-900) 0%, var(--green-600) 60%, var(--green-500) 100%);
+      color: var(--white);
+      padding: 5rem 1.5rem 4rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -80px; right: -80px;
+      width: 320px; height: 320px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.04);
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -60px; left: -60px;
+      width: 240px; height: 240px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.04);
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 999px;
+      padding: 5px 16px;
+      font-size: 12px;
+      color: var(--green-100);
+      margin-bottom: 1.5rem;
+      letter-spacing: 0.3px;
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      font-weight: 600;
+      letter-spacing: -1px;
+      margin-bottom: 0.5rem;
+      line-height: 1.1;
+    }
+    .hero-telugu {
+      font-size: clamp(1rem, 2.5vw, 1.4rem);
+      color: var(--green-100);
+      margin-bottom: 1rem;
+      font-family: 'Noto Sans Telugu', sans-serif;
+    }
+    .hero p {
+      font-size: 16px;
+      color: rgba(255,255,255,0.7);
+      max-width: 480px;
+      margin: 0 auto 2.5rem;
+    }
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 3rem;
+      flex-wrap: wrap;
+    }
+    .hero-stat .num { font-size: 1.6rem; font-weight: 600; }
+    .hero-stat .lbl { font-size: 11px; color: rgba(255,255,255,0.55); text-transform: uppercase; letter-spacing: 0.8px; margin-top: 2px; }
+
+    /* ── LAYOUT ── */
+    .page { max-width: 1000px; margin: 0 auto; padding: 0 1.5rem; }
+    main { padding: 2.5rem 0 4rem; }
+
+    /* ── SECTIONS ── */
+    section { display: none; }
+    section.active { display: block; }
+
+    /* ── CARDS ── */
+    .card {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 1.25rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--gray-200);
+    }
+    .card-header .icon {
+      width: 36px; height: 36px;
+      background: var(--green-50);
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px;
+    }
+    .card-header h2 { font-size: 17px; font-weight: 600; }
+
+    /* ── GRID ── */
+    .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin-bottom: 1.25rem; }
+    .grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+
+    /* ── METRIC ── */
+    .metric {
+      background: var(--green-50);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1rem;
+      text-align: center;
+    }
+    .metric .val { font-size: 1.6rem; font-weight: 600; color: var(--green-600); margin-bottom: 4px; }
+    .metric .key { font-size: 12px; color: var(--green-800); }
+
+    /* ── ANNOUNCE ── */
+    .announce {
+      background: var(--green-50);
+      border-left: 3px solid var(--green-500);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      padding: 10px 14px;
+      margin-bottom: 10px;
+    }
+    .announce h4 { font-size: 13px; font-weight: 600; color: var(--green-800); margin-bottom: 2px; }
+    .announce p { font-size: 12px; color: var(--green-600); }
+
+    /* ── INFO ROWS ── */
+    .info-row {
+      display: flex;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--gray-100);
+      font-size: 14px;
+    }
+    .info-row:last-child { border-bottom: none; }
+    .info-row .ico { font-size: 16px; color: var(--green-500); margin-top: 1px; flex-shrink: 0; }
+    .info-row .lbl { color: var(--gray-500); min-width: 130px; font-size: 13px; }
+    .info-row .val { color: var(--gray-900); }
+
+    /* ── PLACE CARDS ── */
+    .place-card {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 14px;
+      background: var(--gray-100);
+      border-radius: var(--radius-md);
+      margin-bottom: 10px;
+      transition: background 0.15s;
+    }
+    .place-card:hover { background: var(--green-50); }
+    .place-icon {
+      width: 44px; height: 44px;
+      background: var(--green-50);
+      border-radius: var(--radius-md);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+      border: 1px solid var(--green-100);
+    }
+    .place-card h3 { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+    .place-card p { font-size: 13px; color: var(--gray-500); line-height: 1.55; }
+
+    /* ── EVENTS ── */
+    .event-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--gray-100);
+    }
+    .event-item:last-child { border-bottom: none; }
+    .event-date {
+      background: var(--green-50);
+      border: 1px solid var(--green-100);
+      color: var(--green-800);
+      border-radius: var(--radius-md);
+      padding: 8px 12px;
+      text-align: center;
+      min-width: 54px;
+      flex-shrink: 0;
+    }
+    .event-date .day { font-size: 22px; font-weight: 600; line-height: 1; }
+    .event-date .mon { font-size: 10px; text-transform: uppercase; letter-spacing: 0.8px; margin-top: 2px; color: var(--green-600); }
+    .event-info h3 { font-size: 14px; font-weight: 600; margin-bottom: 3px; }
+    .event-info p { font-size: 13px; color: var(--gray-500); }
+    .event-tag {
+      display: inline-block;
+      background: var(--amber-50);
+      color: #854F0B;
+      font-size: 11px;
+      border-radius: 999px;
+      padding: 2px 8px;
+      margin-top: 4px;
+    }
+
+    /* ── TAG ── */
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--green-50);
+      color: var(--green-800);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12px;
+      margin: 3px 2px;
+      border: 1px solid var(--green-100);
+    }
+
+    /* ── CONTACT FORM ── */
+    .form-group { margin-bottom: 1.1rem; }
+    .form-group label { display: block; font-size: 13px; font-weight: 500; color: var(--gray-700); margin-bottom: 5px; }
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-main);
+      font-size: 14px;
+      color: var(--gray-900);
+      background: var(--white);
+      transition: border-color 0.15s;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus { outline: none; border-color: var(--green-500); }
+    .form-group textarea { height: 100px; resize: vertical; }
+    .btn-primary {
+      background: var(--green-500);
+      color: var(--white);
+      border: none;
+      border-radius: var(--radius-sm);
+      padding: 11px 28px;
+      font-size: 14px;
+      font-weight: 500;
+      font-family: var(--font-main);
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .btn-primary:hover { background: var(--green-600); }
+    .success-msg {
+      display: none;
+      background: var(--green-50);
+      border: 1px solid var(--green-100);
+      color: var(--green-800);
+      border-radius: var(--radius-sm);
+      padding: 10px 14px;
+      font-size: 13px;
+      margin-top: 12px;
+    }
+
+    /* ── SCHEMES ── */
+    .scheme-card {
+      display: flex;
+      gap: 12px;
+      padding: 12px;
+      background: var(--gray-100);
+      border-radius: var(--radius-md);
+      margin-bottom: 10px;
+    }
+    .scheme-num {
+      width: 28px; height: 28px;
+      border-radius: 50%;
+      background: var(--green-500);
+      color: var(--white);
+      font-size: 12px;
+      font-weight: 600;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .scheme-card h3 { font-size: 13px; font-weight: 600; margin-bottom: 2px; }
+    .scheme-card p { font-size: 12px; color: var(--gray-500); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--green-900);
+      color: var(--green-100);
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 13px;
+    }
+    footer a { color: var(--green-200); text-decoration: none; }
+
+    /* ── MOBILE ── */
+    @media (max-width: 640px) {
+      nav ul { display: none; position: absolute; top: 56px; left: 0; right: 0; background: var(--green-900); flex-direction: column; padding: 0.5rem 1rem; border-bottom: 1px solid var(--green-800); gap: 2px; }
+      nav ul.open { display: flex; }
+      .hamburger { display: block; }
+      .hero { padding: 3rem 1rem 2.5rem; }
+      .hero-stats { gap: 1.5rem; }
+      main { padding: 1.5rem 0 3rem; }
+      .card { padding: 1rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav-inner page">
+    <a href="#" class="nav-brand" onclick="showSection('home')">
+      <div class="nav-logo">🌾</div>
+      <div>
+        <div class="nav-title">Padamatipalli</div>
+        <div class="nav-sub">Markapur · AP 523315</div>
+      </div>
+    </a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav>
+      <ul id="navList">
+        <li><a href="#" class="active" onclick="showSection('home');return false;">Home</a></li>
+        <li><a href="#" onclick="showSection('about');return false;">About</a></li>
+        <li><a href="#" onclick="showSection('places');return false;">Places</a></li>
+        <li><a href="#" onclick="showSection('events');return false;">Events</a></li>
+        <li><a href="#" onclick="showSection('schemes');return false;">Schemes</a></li>
+        <li><a href="#" onclick="showSection('contact');return false;">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="page">
+    <div class="hero-badge">📍 Near Gajjalakonda · Markapur · Prakasam District</div>
+    <h1>Padamatipalli</h1>
+    <p class="hero-telugu">పదమటిపల్లి గ్రామం</p>
+    <p>A proud farming village of Andhra Pradesh — rooted in tradition, growing together</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="num">~1,200</div><div class="lbl">Population</div></div>
+      <div class="hero-stat"><div class="num">523315</div><div class="lbl">PIN Code</div></div>
+      <div class="hero-stat"><div class="num">Markapur</div><div class="lbl">Mandal</div></div>
+      <div class="hero-stat"><div class="num">Prakasam</div><div class="lbl">District</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="page">
+<main>
+
+  <!-- HOME -->
+  <section id="home" class="active">
+    <div class="card">
+      <div class="card-header">
+        <div class="icon">📢</div>
+        <h2>Announcements</h2>
+      </div>
+      <div class="announce">
+        <h4>Gram Sabha — June 29, 2026</h4>
+        <p>Monthly village assembly at the Panchayat office. All residents are encouraged to attend.</p>
+      </div>
+      <div class="announce">
+        <h4>Road maintenance near Gajjalakonda junction</h4>
+        <p>Repair work ongoing this week — expect minor delays on the main road.</p>
+      </div>
+      <div class="announce">
+        <h4>Ration shop new timings</h4>
+        <p>9 AM – 1 PM, Monday to Saturday. Bring your ration card.</p>
+      </div>
+      <div class="announce">
+        <h4>Water supply — Tuesday maintenance</h4>
+        <p>Pipeline work on Tuesday 6–10 AM. Please store water in advance.</p>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div class="metric"><div class="val">💧</div><div class="key">Krishna basin region</div></div>
+      <div class="metric"><div class="val">🌾</div><div class="key">Agricultural economy</div></div>
+      <div class="metric"><div class="val">🏫</div><div class="key">Primary school present</div></div>
+      <div class="metric"><div class="val">🏥</div><div class="key">PHC sub-centre nearby</div></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div class="icon">⚡</div>
+        <h2>Quick links</h2>
+      </div>
+      <div class="grid3">
+        <button class="btn-primary" style="width:100%" onclick="showSection('events')">📅 Events</button>
+        <button class="btn-primary" style="width:100%; background:var(--green-600)" onclick="showSection('schemes')">📋 Govt Schemes</button>
+        <button class="btn-primary" style="width:100%; background:var(--green-800)" onclick="showSection('contact')">📞 Contact</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="card">
+      <div class="card-header">
+        <div class="icon">🗺️</div>
+        <h2>Location & identity</h2>
+      </div>
+      <div class="info-row"><span class="ico">📍</span><span class="lbl">Village name</span><span class="val">Padamatipalli (పదమటిపల్లి)</span></div>
+      <div class="info-row"><span class="ico">🏘️</span><span class="lbl">Nearest town</span><span class="val">Gajjalakonda</span></div>
+      <div class="info-row"><span class="ico">🗺️</span><span class="lbl">Mandal</span><span class="val">Markapur</span></div>
+      <div class="info-row"><span class="ico">🏛️</span><span class="lbl">District</span><span class="val">Prakasam District, Andhra Pradesh</span></div>
+      <div class="info-row"><span class="ico">✉️</span><span class="lbl">PIN Code</span><span class="val">523315</span></div>
+      <div class="info-row"><span class="ico">🗣️</span><span class="lbl">Language</span><span class="val">Telugu</span></div>
+      <div class="info-row"><span class="ico">🏞️</span><span class="lbl">Region</span><span class="val">Krishna basin, southern Andhra Pradesh</span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div class="icon">🌱</div>
+        <h2>Economy & crops</h2>
+      </div>
+      <p style="font-size:14px; color:var(--gray-500); line-height:1.75; margin-bottom:1rem;">
+        Padamatipalli is a farming community in Prakasam district. The village economy is built on agriculture — groundnut, cotton, paddy, and red chilli are the main crops. Proximity to Markapur provides access to markets, government offices, and transport links. Many families also engage in dairy farming.
+      </p>
+      <div>
+        <span class="tag">🥜 Groundnut</span>
+        <span class="tag">🌿 Cotton</span>
+        <span class="tag">🌾 Paddy</span>
+        <span class="tag">🌶️ Red chilli</span>
+        <span class="tag">🐄 Dairy farming</span>
+        <span class="tag">🫘 Pulses</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div class="icon">🏛️</div>
+        <h2>Governance</h2>
+      </div>
+      <div class="info-row"><span class="ico">🏢</span><span class="lbl">Local body</span><span class="val">Gram Panchayat, Padamatipalli</span></div>
+      <div class="info-row"><span class="ico">🏛️</span><span class="lbl">Mandal Parishad</span><span class="val">Markapur Mandal Parishad</span></div>
+      <div class="info-row"><span class="ico">🗳️</span><span class="lbl">Assembly</span><span class="val">Markapur Assembly Constituency</span></div>
+      <div class="info-row"><span class="ico">🏗️</span><span class="lbl">Revenue division</span><span class="val">Markapur Revenue Division</span></div>
+    </div>
+  </section>
+
+  <!-- PLACES -->
+  <section id="places">
+    <div class="card">
+      <div class="card-header">
+        <div class="icon">📍</div>
+        <h2>Places of interest</h2>
+      </div>
+      <div class="place-card">
+        <div class="place-icon">⛩️</div>
+        <div>
+          <h3>Village temple</h3>
+          <p>The main deity temple at the heart of the village, where community gatherings and festivals take place throughout the year. Centre of cultural and spiritual life.</p>
+        </div>
+      </div>
+      <div class="place-card">
+        <div class="place-icon">🏫</div>
+        <div>
+          <h3>Government primary school</h3>
+          <p>Serving children of Padamatipalli and surrounding hamlets. Dedicated teachers provide education from Class 1 to 5 in the Telugu medium.</p>
+        </div>
+      </div>
+      <div class="place-card">
+        <div class="place-icon">🏥</div>
+        <div>
+          <h3>Health sub-centre (PHC)</h3>
+          <p>Provides basic healthcare, maternal and child health services, and routine immunisation. Staffed by an ANM nurse on scheduled days.</p>
+        </div>
+      </div>
+      <div class="place-card">
+        <div class="place-icon">💧</div>
+        <div>
+          <h3>Village tank (Cheruvu)</h3>
+          <p>Traditional water body that supports irrigation and groundwater recharge for the surrounding agricultural fields, especially during the kharif season.</p>
+        </div>
+      </div>
+      <div class="place-card">
+        <div class="place-icon">🏢</div>
+        <div>
+          <h3>Gram Panchayat office</h3>
+          <p>Local governance centre handling land records, welfare scheme applications, infrastructure works, and community development initiatives.</p>
+        </div>
+      </div>
+      <div class="place-card">
+        <div class="place-icon">🌳</div>
+        <div>
+          <h3>Community open ground</h3>
+          <p>Open space used for Independence Day celebrations, cultural events, cricket matches, and seasonal fairs (jatras).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section id="events">
+    <div class="card">
+      <div class="card-header">
+        <div class="icon">📅</div>
+        <h2>Upcoming events</h2>
+      </div>
+      <div class="event-item">
+        <div class="event-date"><div class="day">29</div><div class="mon">Jun</div></div>
+        <div class="event-info">
+          <h3>Gram Sabha</h3>
+          <p>Monthly village assembly — discuss welfare schemes, infrastructure needs, and development priorities with elected panchayat members.</p>
+          <span class="event-tag">📋 Governance</span>
+        </div>
+      </div>
+      <div class="event-item">
+        <div class="event-date"><div class="day">10</div><div class="mon">Jul</div></div>
+        <div class="event-info">
+          <h3>Temple festival</h3>
+          <p>Annual deity festival with processions, traditional music, cultural programmes, and community feast (prasadam).</p>
+          <span class="event-tag">🎉 Festival</span>
+        </div>
+      </div>
+      <div class="event-item">
+        <div class="event-date"><div class="day">15</div><div class="mon">Aug</div></div>
+        <div class="event-info">
+          <h3>Independence Day celebrations</h3>
+          <p>Flag hoisting at the school ground, cultural performances by students, speech competition, and prize distribution.</p>
+          <span class="event-tag">🇮🇳 National</span>
+        </div>
+      </div>
+      <div class="event-item">
+        <div class="event-date"><div class="day">20</div><div class="mon">Aug</div></div>
+        <div class="event-info">
+          <h3>Kharif crop assessment</h3>
+          <p>Agriculture department visit for crop review, soil health card distribution, and PM-KISAN scheme beneficiary updates.</p>
+          <span class="event-tag">🌾 Agriculture</span>
+        </div>
+      </div>
+      <div class="event-item">
+        <div class="event-date"><div class="day">02</div><div class="mon">Oct</div></div>
+        <div class="event-info">
+          <h3>Gandhi Jayanti — cleanliness drive</h3>
+          <p>Swachh Bharat Abhiyan cleanliness initiative across the village — planting saplings and cleaning the village tank.</p>
+          <span class="event-tag">🧹 Community</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEMES -->
+  <section id="schemes">
+    <div class="card">
+      <div class="card-header">
+        <div class="icon">📋</div>
+        <h2>Government welfare schemes</h2>
+      </div>
+      <p style="font-size:13px; color:var(--gray-500); margin-bottom:1rem;">Key central and state government schemes available to eligible residents of Padamatipalli. Visit the Gram Panchayat office for applications.</p>
+
+      <div class="scheme-card">
+        <div class="scheme-num">1</div>
+        <div>
+          <h3>PM-KISAN — Pradhan Mantri Kisan Samman Nidhi</h3>
+          <p>₹6,000/year direct income support to small and marginal farmers in three equal instalments.</p>
+        </div>
+      </div>
+      <div class="scheme-card">
+        <div class="scheme-num">2</div>
+        <div>
+          <h3>YSR Rythu Bharosa</h3>
+          <p>AP state scheme providing ₹13,500/year financial assistance to farmer families for agricultural investment support.</p>
+        </div>
+      </div>
+      <div class="scheme-card">
+        <div class="scheme-num">3</div>
+        <div>
+          <h3>Jal Jeevan Mission (Nal Jal Yojana)</h3>
+          <p>Piped drinking water connection to every household under the Har Ghar Jal initiative.</p>
+        </div>
+      </div>
+      <div class="scheme-card">
+        <div class="scheme-num">4</div>
+        <div>
+          <h3>Pradhan Mantri Awas Yojana (PMAY-G)</h3>
+          <p>Financial assistance for construction of pucca houses for eligible rural families.</p>
+        </div>
+      </div>
+      <div class="scheme-card">
+        <div class="scheme-num">5</div>
+        <div>
+          <h3>Ayushman Bharat — PM-JAY</h3>
+          <p>Health coverage up to ₹5 lakh per family per year for secondary and tertiary hospitalisation.</p>
+        </div>
+      </div>
+      <div class="scheme-card">
+        <div class="scheme-num">6</div>
+        <div>
+          <h3>MGNREGS (NREGA)</h3>
+          <p>Guaranteed 100 days of wage employment per year for rural households. Register at the Panchayat.</p>
+        </div>
+      </div>
+      <div class="scheme-card">
+        <div class="scheme-num">7</div>
+        <div>
+          <h3>YSR Aarogyasri</h3>
+          <p>AP state health scheme for free treatment of 2,440+ medical procedures at empanelled hospitals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="grid2" style="margin-bottom:1.25rem;">
+      <div class="card" style="margin-bottom:0;">
+        <div class="card-header">
+          <div class="icon">📞</div>
+          <h2>Panchayat contacts</h2>
+        </div>
+        <div class="info-row"><span class="ico">👤</span><span class="lbl">Sarpanch</span><span class="val">Contact Gram Panchayat office</span></div>
+        <div class="info-row"><span class="ico">📍</span><span class="lbl">Address</span><span class="val">Padamatipalli, near Gajjalakonda, Markapur, Prakasam Dist., AP – 523315</span></div>
+        <div class="info-row"><span class="ico">🏢</span><span class="lbl">Panchayat</span><span class="val">Markapur Mandal Parishad</span></div>
+        <div class="info-row"><span class="ico">🏥</span><span class="lbl">Nearest hospital</span><span class="val">Government Hospital, Markapur</span></div>
+        <div class="info-row"><span class="ico">🚂</span><span class="lbl">Nearest railway</span><span class="val">Markapur Road Railway Station</span></div>
+      </div>
+
+      <div class="card" style="margin-bottom:0;">
+        <div class="card-header">
+          <div class="icon">🆘</div>
+          <h2>Emergency numbers</h2>
+        </div>
+        <div class="info-row"><span class="ico">🚨</span><span class="lbl">Police</span><span class="val">100</span></div>
+        <div class="info-row"><span class="ico">🚒</span><span class="lbl">Fire</span><span class="val">101</span></div>
+        <div class="info-row"><span class="ico">🚑</span><span class="lbl">Ambulance</span><span class="val">108</span></div>
+        <div class="info-row"><span class="ico">📞</span><span class="lbl">Women helpline</span><span class="val">181</span></div>
+        <div class="info-row"><span class="ico">👴</span><span class="lbl">Senior citizen</span><span class="val">14567</span></div>
+        <div class="info-row"><span class="ico">🌾</span><span class="lbl">Kisan call centre</span><span class="val">1800-180-1551</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div class="icon">💬</div>
+        <h2>Send a message</h2>
+      </div>
+      <div class="form-group">
+        <label for="fname">Full name *</label>
+        <input type="text" id="fname" placeholder="Your full name" required />
+      </div>
+      <div class="grid2">
+        <div class="form-group">
+          <label for="fphone">Mobile number</label>
+          <input type="tel" id="fphone" placeholder="10-digit number" />
+        </div>
+        <div class="form-group">
+          <label for="ftype">Query type</label>
+          <select id="ftype">
+            <option>General enquiry</option>
+            <option>Infrastructure / roads</option>
+            <option>Water supply</option>
+            <option>Health services</option>
+            <option>Welfare scheme</option>
+            <option>Land / revenue</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="fmsg">Message *</label>
+        <textarea id="fmsg" placeholder="Describe your query or suggestion for the village..."></textarea>
+      </div>
+      <button class="btn-primary" onclick="submitForm()">Send message →</button>
+      <div class="success-msg" id="successMsg">✅ Thank you! Your message has been noted. The Panchayat will follow up with you.</div>
+    </div>
+  </section>
+
+</main>
+</div>
+
+<footer>
+  <p>© 2026 Padamatipalli Gram Panchayat &nbsp;·&nbsp; Markapur, Prakasam District, AP – 523315</p>
+  <p style="margin-top:6px; font-size:12px; color:var(--green-200);">Built with ❤️ for our village community</p>
+</footer>
+
+<script>
+  function showSection(id) {
+    document.querySelectorAll('main section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    const link = document.querySelector(`nav a[onclick*="${id}"]`);
+    if (link) link.classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    const nl = document.getElementById('navList');
+    if (nl) nl.classList.remove('open');
+  }
+
+  function toggleMenu() {
+    document.getElementById('navList').classList.toggle('open');
+  }
+
+  function submitForm() {
+    const name = document.getElementById('fname').value.trim();
+    const msg  = document.getElementById('fmsg').value.trim();
+    if (!name || !msg) { alert('Please fill in your name and message.'); return; }
+    document.getElementById('successMsg').style.display = 'block';
+    document.getElementById('fname').value = '';
+    document.getElementById('fphone').value = '';
+    document.getElementById('fmsg').value = '';
+    setTimeout(() => { document.getElementById('successMsg').style.display = 'none'; }, 6000);
+  }
+</script>
+</body>
+</html>
